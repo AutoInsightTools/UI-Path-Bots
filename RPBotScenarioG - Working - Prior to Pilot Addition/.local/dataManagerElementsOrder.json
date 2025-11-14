@@ -1,0 +1,29 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": null,
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "Input_file_selection&Sequence_1",
+        "ProcessingLogRowNumber&Sequence_5",
+        "CollectionsDescriptorSet&Sequence_8",
+        "LogSummary&Sequence_8",
+        "AccountType&Sequence_8",
+        "ProcessingStartTime&Sequence_8",
+        "isReturnPymtsChecked&Sequence_8",
+        "isReturnsChecked&Sequence_8"
+      ],
+      "ArgumentsSectionElementsOrder": [],
+      "ConstantsSectionElementsOrder": null,
+      "AddedNamespaces": null
+    }
+  ]
+}

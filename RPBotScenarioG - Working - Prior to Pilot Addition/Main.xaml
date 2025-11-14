@@ -1,0 +1,923 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1890,9500" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="48">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Activities.System.Binding</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Word</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Presentations</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="76">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Word</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <ueab:SequenceX DisplayName="Column G Scenario Setting Bot v0.3.0" sap:VirtualizedContainerService.HintSize="1890,15335" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <ueab:SequenceX.Variables>
+      <Variable x:TypeArguments="ue:IWorkbookQuickHandle" Default="[new WorkbookQuickHandle(workbookPath:=&quot;Project_Notebook.xlsx&quot;,visible:=True,autoSave:=False,createNew:=True,readOnly:=False,isWorkspace:=True)]" Name="Notes" />
+      <Variable x:TypeArguments="x:String" Name="Input_file_selection" />
+    </ueab:SequenceX.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:SelectFile InitialDirectory="{x:Null}" Multiselect="{x:Null}" SelectedFiles="{x:Null}" DisplayName="Browse For File" Filter="Excel|*.xlsx;*.xls;*.xlsm;*.xlsb" sap:VirtualizedContainerService.HintSize="816,170" sap2010:WorkflowViewState.IdRef="SelectFile_1" SelectedFile="[Input_file_selection]" />
+    <uix:NApplicationCard AttachMode="SingleWindow" DisplayName="Use Browser Chrome: Portal" sap:VirtualizedContainerService.HintSize="816,15142" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="IfNotOpen" ScopeGuid="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="782,14902" sap2010:WorkflowViewState.IdRef="Sequence_6">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="768,14863" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[Input_file_selection]">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="734,14569" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                    <Sequence.Variables>
+                      <Variable x:TypeArguments="x:Int32" Default="2" Name="ProcessingLogRowNumber" />
+                    </Sequence.Variables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ui:Comment DisplayName="Comment: Processing Logs Sheet Setup" sap:VirtualizedContainerService.HintSize="720,107" sap2010:WorkflowViewState.IdRef="Comment_ProcessingLogsSetup" Text="Processing Logs sheet will be created automatically when we write headers to it">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ui:Comment>
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;A1&quot;)]" DisplayName="Write Header - Row Number" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader1" Value="[&quot;Row Number&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;B1&quot;)]" DisplayName="Write Header - AR Number" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader2" Value="[&quot;AR Number&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;C1&quot;)]" DisplayName="Write Header - Customer Name" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader3" Value="[&quot;Customer Name&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;D1&quot;)]" DisplayName="Write Header - Status" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader4" Value="[&quot;Status&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;E1&quot;)]" DisplayName="Write Header - Changes Applied" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader5" Value="[&quot;Changes Applied&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;F1&quot;)]" DisplayName="Write Header - Duration" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader6" Value="[&quot;Duration&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;G1&quot;)]" DisplayName="Write Header - Issue/Details" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader7" Value="[&quot;Issue/Details&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;H1&quot;)]" DisplayName="Write Header - Timestamp" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogHeader8" Value="[&quot;Timestamp&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;All Returned Payments&quot;).Cell(&quot;BC1&quot;)]" DisplayName="Write Header - Processing Status" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_10" Value="[&quot;Processing Status&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;All Returned Payments&quot;).Cell(&quot;BD1&quot;)]" DisplayName="Write Header - Log Summary" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_11" Value="[&quot;Log Summary&quot;]" />
+                    <ueab:WriteCellX Cell="[Excel.Sheet(&quot;All Returned Payments&quot;).Cell(&quot;BE1&quot;)]" DisplayName="Write Header - Processing Time Stamp" sap:VirtualizedContainerService.HintSize="720,191" sap2010:WorkflowViewState.IdRef="WriteCellX_12" Value="[&quot;Processing Time Stamp&quot;]" />
+                    <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="720,12322" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;All Returned Payments&quot;)]" SaveAfterEachRow="True">
+                      <ueab:ExcelForEachRowX.Body>
+                        <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                          <ActivityAction.Argument1>
+                            <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                          </ActivityAction.Argument1>
+                          <ActivityAction.Argument2>
+                            <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                          </ActivityAction.Argument2>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Sequence DisplayName="Process Row" sap:VirtualizedContainerService.HintSize="686,12107" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="x:Boolean" Default="True" Name="CollectionsDescriptorSet" />
+                              <Variable x:TypeArguments="x:String" Name="LogSummary" />
+                              <Variable x:TypeArguments="x:String" Name="AccountType" />
+                              <Variable x:TypeArguments="x:String" Name="ProcessingStartTime" />
+                              <Variable x:TypeArguments="x:Boolean" Name="isReturnPymtsChecked" />
+                              <Variable x:TypeArguments="x:Boolean" Name="isReturnsChecked" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign DisplayName="Set Start Time" sap:VirtualizedContainerService.HintSize="672,114" sap2010:WorkflowViewState.IdRef="Assign_StartTime">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[ProcessingStartTime]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[Now.ToString("yyyy-MM-dd HH:mm:ss")]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <Assign DisplayName="Determine Account Type" sap:VirtualizedContainerService.HintSize="672,114" sap2010:WorkflowViewState.IdRef="Assign_AccountType">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:String">[AccountType]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:String">[If(CurrentRow.ByField("ISSUER_NAME").StringValue.Contains("FLEET"), "FLEET", "NON-FLEET")]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Processing Time Stamp&quot;)]" DisplayName="Write Timestamp" sap:VirtualizedContainerService.HintSize="672,191" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[ProcessingStartTime]" />
+                            <TryCatch DisplayName="Try Set All Conditions" sap:VirtualizedContainerService.HintSize="672,11649" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <TryCatch.Try>
+                                <Sequence DisplayName="Set Conditions Sequentially" sap:VirtualizedContainerService.HintSize="634,11396" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ui:LogMessage DisplayName="Log: Start Processing" sap:VirtualizedContainerService.HintSize="620,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Processing AR Number: &quot; + CurrentRow.ByField(&quot;AR_NUMBER&quot;).ToString]" />
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'AR Number'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="620,286" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Text="[CurrentRow.ByField(&quot;AR_NUMBER&quot;)]" Version="V4">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="b5225268-07ca-411b-b673-ed57185cd1e3" CvElementArea="930, 342, 108, 24" CvType="InputBox" DesignTimeRectangle="932, 344, 105, 22" DesignTimeScaleFactor="1" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='arn' tag='INPUT' type='text' class='' aaname='' /&gt;" Guid="7481de61-d7b2-47b6-9045-4aa4100429d0" InformativeScreenshot="0dec9ee20e364adbe7c11cfc38ec8e8d.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Credit Manager' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="b5225268-07ca-411b-b673-ed57185cd1e3" CvTextArea="929, 326, 69, 13" CvTextArgument="AR Number" CvType="Text" DesignTimeRectangle="931, 326, 107, 17" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='AR Number' class='jlbl' parentid='searchForm' tag='DIV' type='' check:innerText='AR Number' /&gt;" Guid="c9cc4158-ad21-4e40-99c4-0b8bd396941a" SearchSteps="FuzzySelector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <Delay DisplayName="Wait for Page Ready" Duration="00:00:01" sap:VirtualizedContainerService.HintSize="620,122" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Search'" sap:VirtualizedContainerService.HintSize="620,225" sap2010:WorkflowViewState.IdRef="NClick_20" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="b5225268-07ca-411b-b673-ed57185cd1e3" CvElementArea="813, 390, 81, 26" CvTextArea="820, 395, 47, 14" CvTextArgument="Search" CvType="Button" DesignTimeRectangle="815, 393, 77, 21" DesignTimeScaleFactor="1" FuzzySelectorArgument="&lt;webctrl type='' parentid='searchForm' tag='DIV' class='' aaname='' check:innerText='Search' /&gt;" Guid="a51f04b9-e180-484f-8d0b-c26c40bb721e" InformativeScreenshot="8352d6fee35e000c33d879be7fb3c340.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Credit Manager' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="b5225268-07ca-411b-b673-ed57185cd1e3" CvTextArea="1207, 373, 36, 14" CvTextArgument="Group" CvType="Text" DesignTimeRectangle="814, 380, 508, 12" FuzzySelectorArgument="&lt;webctrl class='jbreak' parentid='searchForm' tag='DIV' type='' aaname='' /&gt;" Guid="03d0c32c-18dc-413f-9a7c-0c2e558c559c" SearchSteps="FuzzySelector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NClick.Target>
+                                    <uix:NClick.VerifyOptions>
+                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                        <uix:VerifyExecutionOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionOptions.Retry>
+                                      </uix:VerifyExecutionOptions>
+                                    </uix:NClick.VerifyOptions>
+                                  </uix:NClick>
+                                  <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Double Click Carrier Name" sap:VirtualizedContainerService.HintSize="620,225" sap2010:WorkflowViewState.IdRef="NClick_2" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="3759799c-eaf2-43f0-9330-a214866d278e" CvTextArea="945, 493, 190, 12" CvTextArgument="TEST OTR RETURN PAYMENT #1" CvType="Text" DesignTimeRectangle="947, 492, 193, 15" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='*' type='' tag='DIV' class='jtd' check:innerText='*' /&gt;" Guid="f4abd748-7b84-4de7-9a27-44cc1cd3537f" ImageBase64="" InformativeScreenshot="3b5bbdbda7d8e90680ea03755ff8b150.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Credit Manager' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="3759799c-eaf2-43f0-9330-a214866d278e" CvTextArea="945, 471, 79, 12" CvTextArgument="Carrier Name" CvType="Text" DesignTimeRectangle="947, 470, 191, 15" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Carrier Name' type='' tag='DIV' class='jtd' check:innerText='Carrier Name' /&gt;" Guid="0cbc90fd-5d22-4545-8a1f-68ad623c7b06" SearchSteps="FuzzySelector, CV" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NClick.Target>
+                                    <uix:NClick.VerifyOptions>
+                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[10]">
+                                        <uix:VerifyExecutionOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionOptions.Retry>
+                                      </uix:VerifyExecutionOptions>
+                                    </uix:NClick.VerifyOptions>
+                                  </uix:NClick>
+                                  <ui:Comment DisplayName="Comment: VALIDATION CHECK - Collections Descriptor" sap:VirtualizedContainerService.HintSize="620,126" sap2010:WorkflowViewState.IdRef="Comment_Validation" Text="✓ CHECK FIRST: Can Collections Descriptor be changed? If locked, exit early without making any changes (no popup!)">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                  </ui:Comment>
+                                  <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Validating Collections Descriptor Access" sap:VirtualizedContainerService.HintSize="620,191" sap2010:WorkflowViewState.IdRef="WriteCellX_ValidateLog" Value="[&quot;Validating Collections Descriptor access...&quot;]" />
+                                  <TryCatch DisplayName="Try Set Collections Descriptor (First Check)" sap:VirtualizedContainerService.HintSize="620,417" sap2010:WorkflowViewState.IdRef="TryCatch_CollectionsDescFirst">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <TryCatch.Try>
+                                      <uix:NSelectItem DisplayName="Select Item 'Collections Descriptor = Crdt Hold Returned Pmt'" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NSelectItem_3" Item="Crdt Hold Returned Pmt" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Timeout="3" Version="V4">
+                                        <uix:NSelectItem.Target>
+                                          <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="1bcb89d6-5da6-4cac-b625-d26cb936baa6" CvElementArea="702, 536, 252, 29" CvType="InputBox" DesignTimeRectangle="703, 537, 250, 27" DesignTimeScaleFactor="1.25" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='collectDesc' tag='SELECT' type='' class='' aaname='' /&gt;" Guid="72be5120-1010-49f9-9d09-6827c639ae50" InformativeScreenshot="e358c866ec2c696a010cd71ae4a2ddc9.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+                                            <uix:TargetAnchorable.Anchors>
+                                              <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                <uix:Target CVScreenId="1bcb89d6-5da6-4cac-b625-d26cb936baa6" CvTextArea="700, 516, 161, 18" CvTextArgument="Collections Descriptor" CvType="Text" DesignTimeRectangle="701, 515, 252, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Collections Descriptor' class='jlbl' parentid='creditForm' tag='DIV' type='' check:innerText='Collections Descriptor' /&gt;" Guid="7e65b3c8-6d5c-44b3-80aa-1122ea863ee9" SearchSteps="FuzzySelector, CV" />
+                                              </scg:List>
+                                            </uix:TargetAnchorable.Anchors>
+                                          </uix:TargetAnchorable>
+                                        </uix:NSelectItem.Target>
+                                      </uix:NSelectItem>
+                                    </TryCatch.Try>
+                                    <TryCatch.Catches>
+                                      <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="404,22" sap2010:WorkflowViewState.IdRef="Catch_CollectionsDescFirst">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ActivityAction x:TypeArguments="s:Exception">
+                                          <ActivityAction.Argument>
+                                            <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                          </ActivityAction.Argument>
+                                          <Sequence DisplayName="Handle Locked - Exit Early" sap:VirtualizedContainerService.HintSize="448,2509" sap2010:WorkflowViewState.IdRef="Sequence_LockedExit">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <Assign DisplayName="Set Summary - Manual Review" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_SummaryManual">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:String">[LogSummary]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:String">["1-MANUAL REVIEW - Collections Locked"]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Write Summary to Main Sheet" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_SummaryManual" Value="[LogSummary]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;A&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Row Number" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsRowNum1" Value="[CurrentIndex.ToString]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;B&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: AR Number" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsAR1" Value="[CurrentRow.ByField(&quot;AR_NUMBER&quot;)]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;C&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Customer Name" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsCarrier1" Value="[CurrentRow.ByField(&quot;CUSTOMER_NAME&quot;)]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;D&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Status" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsFull1" Value="[&quot;1-MANUAL REVIEW&quot;]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;E&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Changes Applied" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsChanges1" Value="[&quot;None - Collections Locked&quot;]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;F&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Duration" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsDuration1" Value="[Math.Round((Now - DateTime.Parse(ProcessingStartTime)).TotalSeconds, 0).ToString &amp; &quot; seconds&quot;]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;G&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Issue" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsIssue1" Value="[&quot;Collections Descriptor Locked&quot;]" />
+                                            <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;H&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Timestamp" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsTime1" Value="[ProcessingStartTime]" />
+                                            <Assign DisplayName="Increment Log Row Counter" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_IncrementLog1">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:Int32">[ProcessingLogRowNumber]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:Int32">[ProcessingLogRowNumber + 1]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Processing Status&quot;)]" DisplayName="Write Status - Manual Review" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_ManualStatus" Value="[&quot;Manual Review Required&quot;]" />
+                                            <Assign DisplayName="Set Flag to Skip All Remaining Steps" sap:VirtualizedContainerService.HintSize="434,114" sap2010:WorkflowViewState.IdRef="Assign_SkipFlag">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:Boolean">[CollectionsDescriptorSet]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:Boolean">[False]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Return' (No Changes Made - No Popup!)" sap:VirtualizedContainerService.HintSize="434,218" sap2010:WorkflowViewState.IdRef="NClick_ReturnNoChanges" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                              <uix:NClick.Target>
+                                                <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="3525ed95-2770-401a-826c-5512bb53800e" CvElementArea="560, 1250, 116, 36" CvTextArea="569, 1258, 67, 19" CvTextArgument="Return" CvType="Button" DesignTimeRectangle="570, 1255, 66, 27" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='contractview' tag='SPAN' type='' class='' aaname='Return' check:innerText='Return' /&gt;" Guid="68388abb-81d1-44ea-8300-635fa7a7459c" InformativeScreenshot="67d690b47752a3ca87a5a49a3306bf09.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='VIDIN LTD' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CVScreenId="3525ed95-2770-401a-826c-5512bb53800e" CvElementArea="560, 1250, 116, 36" CvType="Button" DesignTimeRectangle="642, 1258, 24, 24" FuzzySelectorArgument="&lt;webctrl type='' parentid='contractview' tag='SPAN' class='jimg jprevious' aaname='' /&gt;" Guid="dc7844c4-f650-41a5-9744-f163bebea797" SearchSteps="FuzzySelector, CV" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NClick.Target>
+                                              <uix:NClick.VerifyOptions>
+                                                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                                  <uix:VerifyExecutionOptions.Retry>
+                                                    <InArgument x:TypeArguments="x:Boolean" />
+                                                  </uix:VerifyExecutionOptions.Retry>
+                                                </uix:VerifyExecutionOptions>
+                                              </uix:NClick.VerifyOptions>
+                                            </uix:NClick>
+                                          </Sequence>
+                                        </ActivityAction>
+                                      </Catch>
+                                    </TryCatch.Catches>
+                                  </TryCatch>
+                                  <If Condition="[CollectionsDescriptorSet]" DisplayName="If Collections Descriptor Was Set Successfully" sap:VirtualizedContainerService.HintSize="620,9590" sap2010:WorkflowViewState.IdRef="If_MainProcessing">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <If.Then>
+                                      <Sequence DisplayName="Complete All Remaining Steps" sap:VirtualizedContainerService.HintSize="586,9338" sap2010:WorkflowViewState.IdRef="Sequence_AllSteps">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                        <ui:Comment DisplayName="Comment: SET 1 - STATUS" sap:VirtualizedContainerService.HintSize="552,88" sap2010:WorkflowViewState.IdRef="Comment_1" Text="Set Status to Inactive">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Setting Status" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_13" Value="[&quot;Setting Status to Inactive...&quot;]" />
+                                        <uix:NSelectItem DisplayName="Select Item 'Status = Inactive'" sap:VirtualizedContainerService.HintSize="552,189" sap2010:WorkflowViewState.IdRef="NSelectItem_6" Item="Inactive" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NSelectItem.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="fc588f01-339a-4d44-907e-758e23e1d9c9" CvElementArea="961, 421, 103, 30" CvType="InputBox" DesignTimeRectangle="963, 423, 100, 27" DesignTimeScaleFactor="1.25" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='status' tag='SELECT' type='' class='' aaname='' /&gt;" Guid="e1c97185-a9d3-4341-a7a4-88931b92329f" InformativeScreenshot="008501e2de35e0f7c1f214b602449d26.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="fc588f01-339a-4d44-907e-758e23e1d9c9" CvTextArea="961, 403, 47, 14" CvTextArgument="Status" CvType="Text" DesignTimeRectangle="962, 401, 102, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Status' class='jlbl' parentid='creditForm' tag='DIV' type='' check:innerText='Status' /&gt;" Guid="4771be33-ba05-4593-b019-d7a5eccf3ae5" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NSelectItem.Target>
+                                        </uix:NSelectItem>
+                                        <ui:Comment DisplayName="Comment: STEP 2 SKIPPED - ACCOUNT DESCRIPTOR" sap:VirtualizedContainerService.HintSize="552,107" sap2010:WorkflowViewState.IdRef="Comment_2" Text="Column G: Account Descriptor is kept as-is (no change)">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ui:Comment DisplayName="Comment: SET 3 - ACTION DATE" sap:VirtualizedContainerService.HintSize="552,107" sap2010:WorkflowViewState.IdRef="Comment_ActionDate" Text="Set Action Date from Excel column 'Action Date'">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Setting Action Date" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogActionDate" Value="[&quot;Setting Action Date from Excel...&quot;]" />
+                                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type 'Action Date' from Excel" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="552,286" sap2010:WorkflowViewState.IdRef="NTypeInto_ActionDate" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Text="[DateTime.Parse(CurrentRow.ByField(&quot;NEW_ACTION_DATE&quot;).StringValue).ToString(&quot;yyyy-MM-dd&quot;)]" Version="V4">
+                                          <uix:NTypeInto.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" DesignTimeRectangle="1121, 725, 134, 32" DesignTimeScaleFactor="1.5" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl id='actionDate' tag='INPUT' type='text' class='hasDatepicker' aaname='' /&gt;" Guid="92671ea5-8060-4a16-90d4-9d2a5e2400ed" InformativeScreenshot="016c9003799fb72877342097f2967816.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="9907c4a6-b365-4e86-8053-c39d7bc85758" CvTextArea="1118, 700, 103, 18" CvTextArgument="Action Date" CvType="Text" DesignTimeRectangle="1120, 698, 136, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Action Date' class='jlbl' parentid='creditForm' tag='DIV' type='' check:innerText='Action Date' /&gt;" Guid="7a243d39-75c1-46d2-b0d2-c9d704860d28" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NTypeInto.Target>
+                                          <uix:NTypeInto.VerifyOptions>
+                                            <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                <InArgument x:TypeArguments="x:Double" />
+                                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                            </uix:VerifyExecutionTypeIntoOptions>
+                                          </uix:NTypeInto.VerifyOptions>
+                                        </uix:NTypeInto>
+                                        <ui:Comment DisplayName="Comment: SET 4 - RETURNS QUEUE" sap:VirtualizedContainerService.HintSize="552,107" sap2010:WorkflowViewState.IdRef="Comment_4" Text="Add to Returns Queue (preserves checkbox state)">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Setting Returns Queue" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_Log4" Value="[&quot;Adding to Returns Queue...&quot;]" />
+                                        <Sequence DisplayName="Add to Returns Queue Based on FLEET" sap:VirtualizedContainerService.HintSize="552,1934" sap2010:WorkflowViewState.IdRef="Sequence_QueueOptions">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Queues' Button" sap:VirtualizedContainerService.HintSize="518,225" sap2010:WorkflowViewState.IdRef="NClick_Queues" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                            <uix:NClick.Target>
+                                              <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="6bc7f58f-1512-4e6f-91b7-13f5fc516f3d" CvElementArea="1276, 725, 90, 36" CvTextArea="1287, 731, 39, 20" CvTextArgument="Edit" CvType="Button" DesignTimeRectangle="1279, 728, 84, 30" DesignTimeScaleFactor="1.5" FuzzySelectorArgument="&lt;webctrl type='' parentid='creditForm' tag='DIV' class='' aaname='' check:innerText='Edit' /&gt;" Guid="064a921e-c03d-4e7d-a0fc-675a198ec4ea" InformativeScreenshot="a7aaf367982c92a0f3e9c6e82b637941.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                <uix:TargetAnchorable.Anchors>
+                                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                    <uix:Target CVScreenId="6bc7f58f-1512-4e6f-91b7-13f5fc516f3d" CvTextArea="1118, 700, 103, 18" CvTextArgument="Action Date" CvType="Text" DesignTimeRectangle="1120, 698, 136, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Action Date' class='jlbl' parentid='creditForm' tag='DIV' type='' check:innerText='Action Date' /&gt;" Guid="6fe910dc-37d6-4e67-b991-4828d8d00273" SearchSteps="FuzzySelector, CV" />
+                                                  </scg:List>
+                                                </uix:TargetAnchorable.Anchors>
+                                              </uix:TargetAnchorable>
+                                            </uix:NClick.Target>
+                                            <uix:NClick.VerifyOptions>
+                                              <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[3]">
+                                                <uix:VerifyExecutionOptions.Retry>
+                                                  <InArgument x:TypeArguments="x:Boolean" />
+                                                </uix:VerifyExecutionOptions.Retry>
+                                              </uix:VerifyExecutionOptions>
+                                            </uix:NClick.VerifyOptions>
+                                          </uix:NClick>
+                                          <If Condition="[CurrentRow.ByField(&quot;ISSUER_NAME&quot;).StringValue = string.Format(&quot;FLEET ONE&quot;)]" DisplayName="If FLEET Account" sap:VirtualizedContainerService.HintSize="518,1617" sap2010:WorkflowViewState.IdRef="If_FleetAccount">
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <If.Then>
+                                              <Sequence DisplayName="Handle FLEET Queue Checkbox" sap:VirtualizedContainerService.HintSize="484,728" sap2010:WorkflowViewState.IdRef="Sequence_FleetCheckbox">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <uix:NGetAttribute Attribute="checked" DisplayName="Get Return Pymts Checkbox State" sap:VirtualizedContainerService.HintSize="450,239" sap2010:WorkflowViewState.IdRef="NGetAttribute_ReturnPymts" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                                  <uix:NGetAttribute.Result>
+                                                    <OutArgument x:TypeArguments="x:Boolean">[isReturnPymtsChecked]</OutArgument>
+                                                  </uix:NGetAttribute.Result>
+                                                  <uix:NGetAttribute.Target>
+                                                    <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="623b0cfc-c8a4-4115-ac88-e62ce4d47c66" CvElementArea="1179, 205, 21, 21" CvType="CheckBox" DesignTimeRectangle="1181, 207, 19, 19" DesignTimeScaleFactor="1.5" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl id='autogen30210573556612' type='checkbox' tag='INPUT' class='' aaname='Return Pymts' /&gt;" Guid="118d98e5-8a6d-4178-83c8-c1208cabfe4a" InformativeScreenshot="f12fc2bae86e43b392e865e655d1d16a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='GR AG' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                      <uix:TargetAnchorable.Anchors>
+                                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                          <uix:Target CVScreenId="623b0cfc-c8a4-4115-ac88-e62ce4d47c66" CvTextArea="1204, 205, 118, 21" CvTextArgument="Return Pymts" CvType="Text" DesignTimeRectangle="1205, 202, 116, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl aaname='Return Pymts' type='' tag='LABEL' class='' check:innerText='Return Pymts' /&gt;" Guid="f1596939-4b17-4846-b399-95bc50f01500" SearchSteps="FuzzySelector, CV" />
+                                                        </scg:List>
+                                                      </uix:TargetAnchorable.Anchors>
+                                                    </uix:TargetAnchorable>
+                                                  </uix:NGetAttribute.Target>
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </uix:NGetAttribute>
+                                                <If Condition="[Not isReturnPymtsChecked]" DisplayName="If Not Already Checked" sap:VirtualizedContainerService.HintSize="450,429" sap2010:WorkflowViewState.IdRef="If_CheckReturnPymts">
+                                                  <If.Then>
+                                                    <uix:NClick ActivateBefore="False" ClickType="Single" DisplayName="Click 'Return Pymts' (FLEET)" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_ReturnPymts" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="623b0cfc-c8a4-4115-ac88-e62ce4d47c66" CvElementArea="1179, 205, 21, 21" CvType="CheckBox" DesignTimeRectangle="1181, 207, 19, 19" DesignTimeScaleFactor="1.5" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl id='autogen30210573556612' type='checkbox' tag='INPUT' class='' aaname='Return Pymts' /&gt;" Guid="118d98e5-8a6d-4178-83c8-c1208cabfe4a" InformativeScreenshot="f12fc2bae86e43b392e865e655d1d16a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='GR AG' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                          <uix:TargetAnchorable.Anchors>
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                              <uix:Target CVScreenId="623b0cfc-c8a4-4115-ac88-e62ce4d47c66" CvTextArea="1204, 205, 118, 21" CvTextArgument="Return Pymts" CvType="Text" DesignTimeRectangle="1205, 202, 116, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl aaname='Return Pymts' type='' tag='LABEL' class='' check:innerText='Return Pymts' /&gt;" Guid="f1596939-4b17-4846-b399-95bc50f01500" SearchSteps="FuzzySelector, CV" />
+                                                            </scg:List>
+                                                          </uix:TargetAnchorable.Anchors>
+                                                        </uix:TargetAnchorable>
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                  </If.Then>
+                                                  <If.Else>
+                                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                    </Sequence>
+                                                  </If.Else>
+                                                </If>
+                                              </Sequence>
+                                            </If.Then>
+                                            <If.Else>
+                                              <Sequence DisplayName="Handle Non-FLEET Queue Checkbox" sap:VirtualizedContainerService.HintSize="484,728" sap2010:WorkflowViewState.IdRef="Sequence_NonFleetCheckbox">
+                                                <sap:WorkflowViewStateService.ViewState>
+                                                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  </scg:Dictionary>
+                                                </sap:WorkflowViewStateService.ViewState>
+                                                <uix:NGetAttribute Attribute="checked" DisplayName="Get Returns Checkbox State" sap:VirtualizedContainerService.HintSize="450,239" sap2010:WorkflowViewState.IdRef="NGetAttribute_Returns" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                                  <uix:NGetAttribute.Result>
+                                                    <OutArgument x:TypeArguments="x:Boolean">[isReturnsChecked]</OutArgument>
+                                                  </uix:NGetAttribute.Result>
+                                                  <uix:NGetAttribute.Target>
+                                                    <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="e977ada2-d648-44bd-814d-876ba828a687" CvElementArea="1179, 415, 21, 21" CvType="CheckBox" DesignTimeRectangle="1181, 468, 19, 20" DesignTimeScaleFactor="1.5" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl id='autogen30913151259100' type='checkbox' tag='INPUT' class='' aaname='Returns' /&gt;" Guid="69affaf3-b34d-4a89-b316-99ecea1841e7" InformativeScreenshot="efbadde1cd9f7a2065331370481c1246.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                      <uix:TargetAnchorable.Anchors>
+                                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                          <uix:Target CVScreenId="e977ada2-d648-44bd-814d-876ba828a687" CvTextArea="1217, 469, 63, 18" CvTextArgument="Review" CvType="Text" DesignTimeRectangle="1205, 464, 66, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl aaname='Returns' type='' tag='LABEL' class='' check:innerText='Returns' /&gt;" Guid="a259d090-c62f-4f4f-bf78-ee438f0fffc9" SearchSteps="FuzzySelector, CV" />
+                                                        </scg:List>
+                                                      </uix:TargetAnchorable.Anchors>
+                                                    </uix:TargetAnchorable>
+                                                  </uix:NGetAttribute.Target>
+                                                </uix:NGetAttribute>
+                                                <If Condition="[Not isReturnsChecked]" DisplayName="If Not Already Checked" sap:VirtualizedContainerService.HintSize="450,429" sap2010:WorkflowViewState.IdRef="If_CheckReturns">
+                                                  <If.Then>
+                                                    <uix:NClick ActivateBefore="False" ClickType="Single" DisplayName="Click 'Returns' (Non-FLEET)" sap:VirtualizedContainerService.HintSize="334,157" sap2010:WorkflowViewState.IdRef="NClick_Returns" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                                      <uix:NClick.Target>
+                                                        <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="7cc2758e-eccd-4b72-9b7b-0f6a492d6cf0" CvElementArea="1179, 467, 21, 21" CvType="CheckBox" DesignTimeRectangle="1181, 468, 19, 20" DesignTimeScaleFactor="1.5" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl id='autogen30913151259100' type='checkbox' tag='INPUT' class='' aaname='Returns' /&gt;" Guid="eb3e9dcf-9efe-43cf-8d74-f6e48446717e" InformativeScreenshot="1d7a697ab505f93a25b93af05c46864a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                          <uix:TargetAnchorable.Anchors>
+                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                              <uix:Target CVScreenId="7cc2758e-eccd-4b72-9b7b-0f6a492d6cf0" CvTextArea="1204, 467, 68, 17" CvTextArgument="Returns" CvType="Text" DesignTimeRectangle="1205, 464, 66, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl aaname='Returns' type='' tag='LABEL' class='' check:innerText='Returns' /&gt;" Guid="c34b424a-85b5-470f-a41e-b137d46c222e" SearchSteps="FuzzySelector, CV" />
+                                                            </scg:List>
+                                                          </uix:TargetAnchorable.Anchors>
+                                                        </uix:TargetAnchorable>
+                                                      </uix:NClick.Target>
+                                                    </uix:NClick>
+                                                  </If.Then>
+                                                  <If.Else>
+                                                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                                      <sap:WorkflowViewStateService.ViewState>
+                                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        </scg:Dictionary>
+                                                      </sap:WorkflowViewStateService.ViewState>
+                                                    </Sequence>
+                                                  </If.Else>
+                                                </If>
+                                              </Sequence>
+                                            </If.Else>
+                                          </If>
+                                        </Sequence>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save' (After Queue Selection)" sap:VirtualizedContainerService.HintSize="552,225" sap2010:WorkflowViewState.IdRef="NClick_19" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="61951be9-33d7-41f9-8df4-8121dcb93a61" CvElementArea="1174, 1349, 98, 36" CvTextArea="1183, 1356, 50, 19" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="1176, 1352, 93, 31" DesignTimeScaleFactor="1.5" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl type='' parentid='editQueues_content' class='' tag='DIV' aaname='' check:innerText='Save' /&gt;" Guid="cd46f6a8-3fb0-4e36-887c-4680febfa992" InformativeScreenshot="8ef9be65e264a763c8eb0fc1b06d2e75.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="61951be9-33d7-41f9-8df4-8121dcb93a61" CvElementArea="1277, 1348, 119, 37" CvTextArea="1288, 1355, 68, 20" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="1279, 1351, 116, 33" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='editQueues' tag='TABLE' /&gt;&lt;webctrl aaname='Cancel' type='' tag='A' class='jbtn' check:innerText='Cancel' /&gt;" Guid="7a0aa904-1cd5-4609-b57e-fe0c40d95d8b" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                        <ui:Comment DisplayName="Comment: SET 5 - DAILY LIMIT" sap:VirtualizedContainerService.HintSize="552,88" sap2010:WorkflowViewState.IdRef="Comment_DailyLimit" Text="Set Daily Limit to 0">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Setting Daily Limit" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogDailyLimit" Value="[&quot;Setting Daily Limit to 0...&quot;]" />
+                                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Double" DisplayName="Type Into 'Daily Limit = 0'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="552,286" sap2010:WorkflowViewState.IdRef="NTypeInto_DailyLimit" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Text="0" Version="V4">
+                                          <uix:NTypeInto.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="4ba14508-2946-464b-b3ad-557b579eb3a9" CvElementArea="582, 1027, 162, 35" CvType="InputBox" DesignTimeRectangle="585, 1029, 158, 32" DesignTimeScaleFactor="1.5" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl name='request.contract.dailyLimit' tag='INPUT' type='text' class='' aaname='' /&gt;" Guid="04f30901-2443-4eef-b7b6-7412ec9dfcfe" InformativeScreenshot="015c7a315297562fcdf9b28402a7eaae.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='VIDIN LTD' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="4ba14508-2946-464b-b3ad-557b579eb3a9" CvTextArea="583, 1004, 92, 22" CvTextArgument="Daily Limit" CvType="Text" DesignTimeRectangle="584, 1002, 160, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Daily Limit' class='jlbl' parentid='limits' tag='DIV' type='' check:innerText='Daily Limit' /&gt;" Guid="3fdba43d-97c0-44c0-97ca-38f9307b3aab" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NTypeInto.Target>
+                                          <uix:NTypeInto.VerifyOptions>
+                                            <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                            </uix:VerifyExecutionTypeIntoOptions>
+                                          </uix:NTypeInto.VerifyOptions>
+                                        </uix:NTypeInto>
+                                        <ui:Comment DisplayName="Comment: SET 6 - NAVIGATE TO PAYMENT TAB" sap:VirtualizedContainerService.HintSize="552,88" sap2010:WorkflowViewState.IdRef="Comment_6" Text="Now set Payment tab fields">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Navigating to Payment Tab" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_Log6" Value="[&quot;Navigating to Payment tab...&quot;]" />
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Payment Tab'" sap:VirtualizedContainerService.HintSize="552,225" sap2010:WorkflowViewState.IdRef="NClick_3" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="a382324b-b877-47c0-a1bc-b13cf252d41a" CvElementArea="973, 684, 120, 32" CvTextArea="1008, 690, 75, 21" CvTextArgument="Payment" CvType="Button" DesignTimeRectangle="973, 683, 120, 33" DesignTimeScaleFactor="1" ElementType="Button" Guid="f6ff7a65-38d4-4182-bc35-b7883f6339eb" InformativeScreenshot="ea6905141a7547ae656fb51f436b9ea9.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="682, 716, 749, 7" FuzzySelectorArgument="&lt;webctrl class='jbreak' type='' aaname='' parentid='creditForm' tag='DIV' /&gt;" Guid="f1cd8e65-1443-40ea-b34b-f07271fa2c91" SearchSteps="FuzzySelector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                        <ui:Comment DisplayName="Comment: SET 7 - PAYMENT APP METHOD" sap:VirtualizedContainerService.HintSize="552,88" sap2010:WorkflowViewState.IdRef="Comment_8" Text="Set Payment App Method to Invoice Match">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Setting Payment App Method" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_Log8" Value="[&quot;Setting Payment App Method to Invoice Match...&quot;]" />
+                                        <uix:NSelectItem DisplayName="Select Item 'Payment App Method = INVOICE MATCH'" sap:VirtualizedContainerService.HintSize="552,189" sap2010:WorkflowViewState.IdRef="NSelectItem_5" Item="INVOICE MATCH" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Timeout="[5]" Version="V4">
+                                          <uix:NSelectItem.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="7e497e8f-29b2-49a2-9d54-c3beabfbe5e9" CvElementArea="701, 838, 171, 30" CvType="InputBox" DesignTimeRectangle="703, 840, 167, 27" DesignTimeScaleFactor="1.25" ElementType="DropDown" FuzzySelectorArgument="&lt;webctrl id='abc' name='request.contract.pmtAppMethod' tag='SELECT' type='' class='' aaname='' /&gt;" Guid="100285d2-f97d-4d7d-ab9c-8f7df1239338" InformativeScreenshot="a057e11d0e1e8bd5ed0a41f581dceae4.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="7e497e8f-29b2-49a2-9d54-c3beabfbe5e9" CvTextArea="701, 818, 157, 18" CvTextArgument="Payment App Method" CvType="Text" DesignTimeRectangle="701, 817, 170, 22" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Payment App Method' class='jlbl' parentid='paymentinfo' tag='DIV' type='' check:innerText='Payment App Method' /&gt;" Guid="dc8523dc-994a-4b42-a4dd-8e420dc3b99a" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NSelectItem.Target>
+                                        </uix:NSelectItem>
+                                        <ui:Comment DisplayName="Comment: SET 8 - ADD COMMENT" sap:VirtualizedContainerService.HintSize="552,88" sap2010:WorkflowViewState.IdRef="Comment_10" Text="All conditions have been set - Add Comment!">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </ui:Comment>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Log: Adding Comment" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_Log10" Value="[&quot;Adding comment to record...&quot;]" />
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Comments Tab'" sap:VirtualizedContainerService.HintSize="552,189" sap2010:WorkflowViewState.IdRef="NClick_13" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Timeout="[5]" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="d499083f-9a7d-47b9-bc3c-938e995df536" CvElementArea="1197, 1026, 136, 33" CvTextArea="1206, 1033, 94, 17" CvTextArgument="Comments" CvType="Button" DesignTimeRectangle="1200, 1030, 130, 27" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl type='' class='' parentid='contractview' tag='DIV' aaname='' check:innerText='Comments' /&gt;" Guid="5ab21cf9-7b9b-46d4-bf7e-3be0988b39ea" InformativeScreenshot="e2ee1e5f6f24db51ef309dfbc1377f48.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="682, 1014, 1212, 15" FuzzySelectorArgument="&lt;webctrl parentid='contractview' tag='DIV' type='' class='jbreak' aaname='' /&gt;" Guid="6d0ac336-9ada-4133-965f-7d46f6a68072" SearchSteps="FuzzySelector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Add Comment'" sap:VirtualizedContainerService.HintSize="552,189" sap2010:WorkflowViewState.IdRef="NClick_14" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Timeout="[5]" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="a04f4500-e09a-4d03-8199-aba98df18cf9" CvElementArea="1068, 830, 77, 32" CvType="Button" DesignTimeRectangle="1070, 833, 72, 26" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl parentid='comments' tag='TABLE' /&gt;&lt;webctrl type='' parentid='comments_content' class='' tag='DIV' aaname='' check:innerText='Add' /&gt;" Guid="00e8b6a3-5840-4718-b643-9fb91da19a3b" InformativeScreenshot="ed000c18a20dac5ac2c14ab44a6fa343.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="1069, 783, 336, 41" FuzzySelectorArgument="&lt;webctrl parentid='comments' tag='TABLE' /&gt;&lt;webctrl type='' parentid='comments_content' class='jedt jwrpb' tag='DIV' aaname=' &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;     &amp;#x9;' check:innerText='Show last&amp;#xA;comments.&amp;#xA;Refresh' /&gt;" Guid="e72ebdd0-5d79-46df-8cec-1952d7d3e634" SearchSteps="FuzzySelector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Comment 'RETURNED PAYMENT #1 with Amount'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="552,250" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Text="[string.Format(&quot;RETURNED PAYMENT #1{0}{1}1ST RETURN ${2} - NSF - GF'S REQUIRED - AUTOMATED RETURN NOTICE{3}{4}**Changed to INVOICE MATCH - Once replaced, and before the account is reactivated, change back to FIFO!&quot;, Environment.NewLine, Environment.NewLine, CurrentRow.ByField(&quot;AMOUNT&quot;).ToString(), Environment.NewLine, Environment.NewLine)]" Version="V4">
+                                          <uix:NTypeInto.Target>
+                                            <uix:TargetAnchorable DesignTimeRectangle="0, 0, 0, 0" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='TEXTAREA' id='*comment*' /&gt;" Guid="comment-textarea-guid" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" />
+                                          </uix:NTypeInto.Target>
+                                        </uix:NTypeInto>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save Comment'" sap:VirtualizedContainerService.HintSize="552,189" sap2010:WorkflowViewState.IdRef="NClick_15" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Timeout="[5]" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="66c59d04-c480-4adc-b049-e3fec8ef2599" CvElementArea="1061, 731, 82, 31" CvTextArea="1069, 737, 42, 17" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="1063, 734, 78, 26" DesignTimeScaleFactor="1.25" FuzzySelectorArgument="&lt;webctrl parentid='commentsAdd' tag='TABLE' /&gt;&lt;webctrl type='' parentid='commentsAdd_content' class='' tag='DIV' aaname='' check:innerText='Save' /&gt;" Guid="87cc3f0e-7132-4b9f-aa3d-ccac5c463a0f" InformativeScreenshot="86a201108f9ead78d0fef42b08f60100.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="1061, 659, 449, 59" FuzzySelectorArgument="&lt;webctrl parentid='commentsAdd' tag='TABLE' /&gt;&lt;webctrl type='' aaname=' &amp;#x9;&amp;#x9;          &amp;#x9;&amp;#x9;    ' parentid='commentsAdd_content' class='jedt jwrpi' tag='DIV' check:innerText='Share Options&amp;#xA;Share comment with Account Manager' /&gt;" Guid="668a27c1-8705-4494-b336-504840e13d3e" SearchSteps="FuzzySelector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Close Comments'" sap:VirtualizedContainerService.HintSize="552,225" sap2010:WorkflowViewState.IdRef="NClick_17" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="1805b0c4-2526-49d2-b2a1-c54e22f2e60f" CvElementArea="1335, 971, 107, 36" CvType="Button" DesignTimeRectangle="1338, 974, 102, 30" DesignTimeScaleFactor="1.5" FuzzySelectorArgument="&lt;webctrl parentid='comments' tag='TABLE' /&gt;&lt;webctrl type='' aaname='' parentid='comments_content' class='' tag='DIV' check:innerText='Close' /&gt;" Guid="507b46db-bf01-466f-a1c8-646524e6c444" InformativeScreenshot="15f2236ada000821b9efc405db3081ec.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='COLLECTIONS TRAINING' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target DesignTimeRectangle="1026, 913, 402, 51" FuzzySelectorArgument="&lt;webctrl parentid='comments' tag='TABLE' /&gt;&lt;webctrl type='' parentid='comments_content' class='jedt jwrpb' tag='DIV' aaname=' &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;      &amp;#x9;     &amp;#x9;' check:innerText='Show last&amp;#xA;comments.&amp;#xA;Refresh' /&gt;" Guid="31b1b4f8-fcd6-4b3b-9ef8-b1d2545af187" SearchSteps="FuzzySelector" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Processing Status&quot;)]" DisplayName="Write Status - Success" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_8" Value="[&quot;Processed&quot;]" />
+                                        <Assign DisplayName="Set Summary - Success" sap:VirtualizedContainerService.HintSize="552,114" sap2010:WorkflowViewState.IdRef="Assign_SummarySuccess">
+                                          <Assign.To>
+                                            <OutArgument x:TypeArguments="x:String">[LogSummary]</OutArgument>
+                                          </Assign.To>
+                                          <Assign.Value>
+                                            <InArgument x:TypeArguments="x:String">["3-SUCCESS - Completed in " &amp; Math.Round((Now - DateTime.Parse(ProcessingStartTime)).TotalSeconds, 0).ToString &amp; " seconds"]</InArgument>
+                                          </Assign.Value>
+                                        </Assign>
+                                        <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Write Summary to Main Sheet" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_SummarySuccess" Value="[LogSummary]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;A&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Row Number" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsRowNum2" Value="[CurrentIndex.ToString]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;B&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: AR Number" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsAR2" Value="[CurrentRow.ByField(&quot;AR_NUMBER&quot;)]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;C&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Customer Name" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsCarrier2" Value="[CurrentRow.ByField(&quot;CUSTOMER_NAME&quot;)]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;D&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Status" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsFull2" Value="[&quot;3-SUCCESS&quot;]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;E&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Changes Applied" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsChanges2" Value="[&quot;Collections Desc, Status, Action Date, Queue, Daily Limit, Payment Method, Comment&quot;]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;F&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Duration" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsDuration2" Value="[Math.Round((Now - DateTime.Parse(ProcessingStartTime)).TotalSeconds, 0).ToString &amp; &quot; seconds&quot;]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;G&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Issue/Details" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsIssue2" Value="[&quot;&quot;]" />
+                                        <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Processing Logs&quot;).Cell(&quot;H&quot; &amp; ProcessingLogRowNumber.ToString)]" DisplayName="Write to Logs: Timestamp" sap:VirtualizedContainerService.HintSize="552,191" sap2010:WorkflowViewState.IdRef="WriteCellX_LogsTime2" Value="[ProcessingStartTime]" />
+                                        <Assign DisplayName="Increment Log Row Counter" sap:VirtualizedContainerService.HintSize="552,114" sap2010:WorkflowViewState.IdRef="Assign_IncrementLog2">
+                                          <Assign.To>
+                                            <OutArgument x:TypeArguments="x:Int32">[ProcessingLogRowNumber]</OutArgument>
+                                          </Assign.To>
+                                          <Assign.Value>
+                                            <InArgument x:TypeArguments="x:Int32">[ProcessingLogRowNumber + 1]</InArgument>
+                                          </Assign.Value>
+                                        </Assign>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save'" sap:VirtualizedContainerService.HintSize="552,225" sap2010:WorkflowViewState.IdRef="NClick_4" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="6d28b520-78cb-4876-9b5c-1ce0b15b9e9d" CvElementArea="706, 1206, 99, 36" CvTextArea="716, 1213, 51, 19" CvTextArgument="Save" CvType="Button" DesignTimeRectangle="718, 1210, 48, 27" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='saveContractForm' tag='SPAN' type='' class='' aaname='Save' check:innerText='Save' /&gt;" Guid="33c4288f-a6b8-4c28-aca6-0afdda48f7ad" InformativeScreenshot="6c4f28fd35cd854e27d098687ed6745e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="6d28b520-78cb-4876-9b5c-1ce0b15b9e9d" CvElementArea="706, 1206, 99, 36" CvType="Button" DesignTimeRectangle="772, 1213, 24, 24" FuzzySelectorArgument="&lt;webctrl type='' parentid='saveContractForm' tag='SPAN' class='jimg jsave' aaname='' /&gt;" Guid="4a5e0e54-67a5-4596-a7e3-456b3cbb81e6" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears" Timeout="[5]">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'OK'" sap:VirtualizedContainerService.HintSize="552,225" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="b528032e-f93a-45d3-b395-09ed39f95077" CvElementArea="1235, 724, 81, 37" CvTextArea="1246, 731, 32, 19" CvTextArgument="OK" CvType="Button" DesignTimeRectangle="1247, 728, 29, 27" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='alert' tag='TABLE' /&gt;&lt;webctrl type='' tag='SPAN' class='' aaname='OK' check:innerText='OK' /&gt;" Guid="b1deaba7-e3f1-432a-a829-767b8c08488b" InformativeScreenshot="0c0a0e0f7540174e91b276c20126538b.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="b528032e-f93a-45d3-b395-09ed39f95077" CvElementArea="1235, 724, 81, 37" CvType="Button" DesignTimeRectangle="1282, 731, 24, 24" FuzzySelectorArgument="&lt;webctrl parentid='alert' tag='TABLE' /&gt;&lt;webctrl class='jimg jok' type='' tag='SPAN' aaname='' /&gt;" Guid="be319b42-547e-4b00-b8d0-f89870e045cc" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                              <uix:VerifyExecutionOptions.Timeout>
+                                                <InArgument x:TypeArguments="x:Double" />
+                                              </uix:VerifyExecutionOptions.Timeout>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Return'" sap:VirtualizedContainerService.HintSize="552,216" sap2010:WorkflowViewState.IdRef="NClick_21" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9ea69493-1ed2-4c2f-b167-89ee75de652f" Version="V4">
+                                          <uix:NClick.Target>
+                                            <uix:TargetAnchorable BrowserURL="efsportal.efsllc.com/CreditManagerWeb/Customer" CVScreenId="b2df5d74-55e2-40c8-8802-c419c1b31a0f" CvElementArea="560, 1205, 116, 36" CvTextArea="569, 1213, 67, 19" CvTextArgument="Return" CvType="Button" DesignTimeRectangle="570, 1210, 66, 27" DesignTimeScaleFactor="1.5" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='contractview' tag='SPAN' type='' class='' aaname='Return' check:innerText='Return' /&gt;" Guid="5fdfc470-429b-4226-b839-ceed52ec0945" InformativeScreenshot="60b3c76535c01ecede6d7d23c279de3e.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TEST OTR RETURN PAYMENT #1' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                              <uix:TargetAnchorable.Anchors>
+                                                <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                  <uix:Target CVScreenId="b2df5d74-55e2-40c8-8802-c419c1b31a0f" CvElementArea="560, 1205, 116, 36" CvType="Button" DesignTimeRectangle="642, 1213, 24, 24" FuzzySelectorArgument="&lt;webctrl type='' parentid='contractview' tag='SPAN' class='jimg jprevious' aaname='' /&gt;" Guid="ee427efb-b042-47fe-9a41-06226681ba66" SearchSteps="FuzzySelector, CV" />
+                                                </scg:List>
+                                              </uix:TargetAnchorable.Anchors>
+                                            </uix:TargetAnchorable>
+                                          </uix:NClick.Target>
+                                          <uix:NClick.VerifyOptions>
+                                            <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                              <uix:VerifyExecutionOptions.Retry>
+                                                <InArgument x:TypeArguments="x:Boolean" />
+                                              </uix:VerifyExecutionOptions.Retry>
+                                              <uix:VerifyExecutionOptions.Timeout>
+                                                <InArgument x:TypeArguments="x:Double" />
+                                              </uix:VerifyExecutionOptions.Timeout>
+                                            </uix:VerifyExecutionOptions>
+                                          </uix:NClick.VerifyOptions>
+                                        </uix:NClick>
+                                      </Sequence>
+                                    </If.Then>
+                                    <If.Else>
+                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                        <sap:WorkflowViewStateService.ViewState>
+                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                          </scg:Dictionary>
+                                        </sap:WorkflowViewStateService.ViewState>
+                                      </Sequence>
+                                    </If.Else>
+                                  </If>
+                                </Sequence>
+                              </TryCatch.Try>
+                              <TryCatch.Catches>
+                                <Catch x:TypeArguments="s:Exception" sap:VirtualizedContainerService.HintSize="638,22" sap2010:WorkflowViewState.IdRef="Catch`1_1">
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <ActivityAction x:TypeArguments="s:Exception">
+                                    <ActivityAction.Argument>
+                                      <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+                                    </ActivityAction.Argument>
+                                    <Sequence DisplayName="Log Failure" sap:VirtualizedContainerService.HintSize="448,518" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                      <sap:WorkflowViewStateService.ViewState>
+                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                        </scg:Dictionary>
+                                      </sap:WorkflowViewStateService.ViewState>
+                                      <ui:LogMessage DisplayName="Log Message: Error" sap:VirtualizedContainerService.HintSize="434,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Warn" Message="[&quot;Failed to process AR Number: &quot; + CurrentRow.ByField(&quot;AR_NUMBER&quot;).ToString + &quot;. Error: &quot; + exception.Message]" />
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Processing Status&quot;)]" DisplayName="Write Status - Failure" sap:VirtualizedContainerService.HintSize="434,191" sap2010:WorkflowViewState.IdRef="WriteCellX_5" Value="[&quot;Error&quot;]" />
+                                      <ueab:WriteCellX Cell="[CurrentRow.ByField(&quot;Log Summary&quot;)]" DisplayName="Write Log Details - Failure" sap:VirtualizedContainerService.HintSize="374,113" sap2010:WorkflowViewState.IdRef="WriteCellX_6" Value="[&quot;2-ERROR - &quot; &amp; exception.Message]" />
+                                    </Sequence>
+                                  </ActivityAction>
+                                </Catch>
+                              </TryCatch.Catches>
+                            </TryCatch>
+                          </Sequence>
+                        </ActivityAction>
+                      </ueab:ExcelForEachRowX.Body>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </ueab:ExcelForEachRowX>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 2576, 1408" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxIAAAsSAdLdfvwAAAAHdElNRQffBxAAJQbMFfoHAAABiElEQVQ4T6WTvYrCQBSFownYmtJe1EpSbJFaLfyp02njT6VFaouIYieBWCmIiKUvIDbWimgp+gKCYPARPJu5YWLi6ha7Fz5y59xz7zAzRHBCccAf+XJ4WyBSqRRqtRo6nQ4Mw0ClUoEsy6++wIJotVq43+9YLBao1+sol8tYLpdgYVmW3/9sDIfDOJ/PtKMoitTU7/eRz+c9z3g8piGapnHtOeB0OiGZTFIuSRJWqxWZY7GY58lkMqRNp1OuuYXhcIhsNusZGZvNBrfbLaA1Gg0a0G63ueYW9vu9Z+Kw8O1EXK9X0iORCB3T0QTkcjnouh4wqqpKRn7+aDSK3W6Hx+MBRVFIC4VC7CugWq3ShbGcwy6ShW3btOvlckG32+W7+hFQLBaxXq8Dhe12S41+7QNuwmI+n3sFFuzJ+PoX3CSRSGAymVDOz1EqlfzGT/wUTdOkAe9qbwgK8Xicmo/HIz0VI51OBzwvPBeDwQCj0Qi9Xg+z2Ywu8nA4oNls+hte+c/vLCjfCDeU/1fqWgkAAAAASUVORK5CYII=" InformativeScreenshot="dd7848312fa58c83bcddfa288cc3d447.jpg" Selector="&lt;html app='chrome.exe' url='*efsportal.efsllc.com*' /&gt;" Title="Portal" Url="https://efsportal.efsllc.com/CreditManagerWeb/Customer" Version="V1" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </ueab:SequenceX>
+</Activity>
